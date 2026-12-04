@@ -1,0 +1,7 @@
+numpy
+torch
+transformers
+accelerate
+datasets
+tqdm
+pymoo
